@@ -1,0 +1,8 @@
+target/
+*.class
+.idea/
+*.iml
+txt.DataSource
+*.dat
+Thumbs.db
+.DS_Store
